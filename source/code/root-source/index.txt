@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Port (Yay!)</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="source/images/untitled-pixel-art@4x (1).png">
+
+</head>
+<body>
+
+    <header>
+        <h1>Hello, world!</h1>
+        <p>This is the place where I will keep all my stuff. Go to:</p>
+        <nav>
+            <ul>
+                <li><a href="https://mflight248-hub.github.io/anix">Anix</a></li>
+                <li><a href="https://mflight248-hub.github.io/Hide-Up">Hide Up!</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="https://mflight248-hub.github.io/pure-journey">Pure Journey YT Channel</a></li>
+                <li><a href="https://sites.google.com/view/scratchertech/home">Scratcher Tech!</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="news-box" id="news">
+            <h2>🚨 MASSIVE NEWS!!! 🚨</h2>
+            <img class="news-image" src="https://media.istockphoto.com/id/1477858506/photo/news-online-in-phone-reading-newspaper-from-website-digital-publication-and-magazine-mockup.jpg?s=1024x1024&w=is&k=20&c=AlvYzHJjpG2COQZOj0zU1GaG_gt8CT-MnSQ236tUQvg=" alt="News mock up">
+            <h3>ANIX Released!</h3>
+            <p><b>Date:</b> 27/09/26</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Nothing else :P</p>
+    </footer>
+   
+</html>

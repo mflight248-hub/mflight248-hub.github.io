@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" type="image/png" href="source/images/untitled-pixel-art@4x (1).png">
+  <title>Pure Journey - An Amazing Story</title>
+</head>
+<body>
+
+  <header>
+    <h1>Let's explore the world!</h1>
+  </header>
+
+  <main>
+    <p>❤️ <strong>A Voice for Those Who Need to Be Heard</strong></p>
+
+    <p>This platform was created with one purpose: to give a voice to the voiceless, raise awareness for Palestine and support people in need around the world. 🌍</p>
+
+    <p>We believe every human life matters, every story deserves to be heard, and every act of kindness can make a difference. Together, let's spread awareness, share hope, show compassion and stand with those who need our support. Because humanity has no borders, and kindness has no limits. ❤️🤝</p>
+
+    <p>Welcome to my little travel corner! 🌍✈️ Join me as I share glimpses of my travels, adventures, hidden gems, and special moments along the way. ❤️ Life is a journey, so let's explore the world together! 🌸</p>
+
+    <p>🌿 <strong>Let's explore the world!</strong> ✨</p>
+
+    <p>💖 Spreading positivity &amp; good vibes<br>
+    🌸 Daily inspiration • Positive guidance<br>
+    🦋 Believe in yourself, grow with grace<br>
+    ☀️ Let’s make life more beautiful, one day at a time!</p>
+
+    <p>My slogan: “Positive thoughts, peaceful hearts, beautiful journeys.” 🌍💫</p>
+
+   
+<div class="flex flex-wrap gap-2">
+  <a href="https://www.youtube.com/@Lets-Explore-the-World786" target="_blank" rel="noopener noreferrer" 
+     class="px-4 py-2 rounded font-medium text-white bg-[#FF0000] hover:bg-[#CC0000] transition">
+    Visit the Pure Journey YouTube Channel
+  </a>
+
+  <a href="https://www.facebook.com/people/Pure-Journey/61596863213052/?rdid=mcbTjt5ZghS9lR4T&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1C4g5YcSqU%2F" target="_blank" rel="noopener noreferrer" 
+     class="px-4 py-2 rounded font-medium text-white bg-[#1877F2] hover:bg-[#145DBF] transition">
+    Visit the Pure Journey FaceBook page
+  </a>
+
+  <a href="https://www.tiktok.com/@lets-explore-the-world" target="_blank" rel="noopener noreferrer" 
+     class="px-4 py-2 rounded font-medium text-white bg-[#000000] hover:bg-[#222222] transition">
+    Visit the Pure Journey TikTok account
+  </a>
+
+  <a href="https://instagram.com/purejourney786?evlk=MTJocGNmYnRxZjNhMA==" target="_blank" rel="noopener noreferrer" 
+     class="px-4 py-2 rounded font-medium text-white bg-gradient-to-r from-[#833AB4] via-[#FD1D1D] to-[#F77737] hover:opacity-90 transition">
+    Visit the Pure Journey Instagram account
+  </a>
+
+
+    
+  </main>
+
+</body>
+</html>
